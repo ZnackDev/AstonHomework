@@ -1,4 +1,4 @@
-package Module1;
+package ru.aston.hometask.module1;
 
 public class Person {
 
