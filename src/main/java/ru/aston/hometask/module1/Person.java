@@ -1,9 +1,12 @@
-package Module1;
+package ru.aston.hometask.module1;
+
+import java.util.Objects;
 
 public class Person {
 
     private String name;
     private int age;
+
 
     public String getName() {
         return name;
@@ -21,11 +24,17 @@ public class Person {
         this.age = age;
     }
 
-    public Person(){}
+    public Person() {
+    }
 
-    public Person(String name, int age){
+    public Person(String name, int age) {
         this.name = name;
         this.age = age;
+    }
+
+    public Person(Person other) {
+        this.name = Objects.requireNonNull(other.getName(), "Name must not be null");
+        this.age = other.getAge();
     }
 
 }
