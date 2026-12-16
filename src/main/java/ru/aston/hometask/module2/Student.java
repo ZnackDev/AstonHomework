@@ -40,7 +40,7 @@ public class Student {
     @Override
     public String toString() {
         List<String> bookNames = new ArrayList<>();
-        for (Book book : this.books) {
+        for (Book book : books) {
             bookNames.add(book.getBookName());
         }
         return "Student{" +
