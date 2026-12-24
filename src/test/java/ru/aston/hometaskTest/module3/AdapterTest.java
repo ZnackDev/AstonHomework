@@ -22,7 +22,7 @@ public class AdapterTest {
     }
 
     @Test
-    void testOldBankAPIAdaper() {
+    void testOldBankAPIAdapter() {
         assertEquals("Оплата старым способом", oldBankAPIAdapter.pay());
     }
 
