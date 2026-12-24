@@ -1,3 +1,5 @@
+package ru.aston.hometaskTest.module2;
+
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module2.Book;
 import ru.aston.hometask.module2.Student;
