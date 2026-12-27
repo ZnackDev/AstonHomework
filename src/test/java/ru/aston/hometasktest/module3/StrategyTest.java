@@ -1,4 +1,4 @@
-package ru.aston.hometaskTest.module3;
+package ru.aston.hometasktest.module3;
 
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module3.strategy.CardPayment;
@@ -14,10 +14,10 @@ public class StrategyTest {
     private final CashPayment cashPayment = new CashPayment();
     private final CryptoPayment cryptoPayment = new CryptoPayment();
 
-    private Customer testCustomer = new Customer(cardPayment);
+    private final Customer testCustomer = new Customer(cardPayment);
 
     @Test
-    void mustReturnTheCardPaymentMethod() {
+    void must_returnTheCard_paymentMethod() {
 
         String result = testCustomer.payment();
 
@@ -25,7 +25,7 @@ public class StrategyTest {
     }
 
     @Test
-    void mustReturnTheCashPaymentMethod() {
+    void must_returnTheCash_paymentMethod() {
         testCustomer.setPaymentStrategy(cashPayment);
 
         String result = testCustomer.payment();
@@ -34,7 +34,7 @@ public class StrategyTest {
     }
 
     @Test
-    void mustReturnTheCryptoPaymentMethod() {
+    void must_returnTheCrypto_paymentMethod() {
         testCustomer.setPaymentStrategy(cryptoPayment);
 
         String result = testCustomer.payment();

@@ -1,4 +1,4 @@
-package ru.aston.hometaskTest.module3;
+package ru.aston.hometasktest.module3;
 
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module3.builder.Person;
@@ -16,12 +16,12 @@ public class BuilderTest {
 
 
     @Test
-    void testPersonCreation() {
+    void test_PersonCreation() {
         assertNotNull(person);
     }
 
     @Test
-    void testPersonParams() {
+    void test_PersonParams() {
         assertEquals("Nik", person.getName());
         assertEquals(22, person.getAge());
         assertEquals("Helicopter", person.getKind());

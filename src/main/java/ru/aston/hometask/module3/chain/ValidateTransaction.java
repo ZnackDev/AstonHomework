@@ -1,4 +1,4 @@
-package ru.aston.hometask.module3.chainOfResponsibility;
+package ru.aston.hometask.module3.chain;
 
 public abstract class ValidateTransaction {
 

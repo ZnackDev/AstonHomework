@@ -1,4 +1,4 @@
-package ru.aston.hometaskTest.module2;
+package ru.aston.hometasktest.module2;
 
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module2.Book;
