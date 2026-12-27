@@ -1,4 +1,4 @@
-package ru.aston.hometaskTest.module3;
+package ru.aston.hometasktest.module3;
 
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module3.adapter.OldBankAPI;
@@ -17,12 +17,12 @@ public class AdapterTest {
     private final OldBankAPIAdapter oldBankAPIAdapter = new OldBankAPIAdapter(oldBankAPI);
 
     @Test
-    void testPayPal() {
+    void test_PayPal() {
         assertEquals("Оплата через PayPal", payment.pay());
     }
 
     @Test
-    void testOldBankAPIAdapter() {
+    void test_OldBankAPI_adapter() {
         assertEquals("Оплата старым способом", oldBankAPIAdapter.pay());
     }
 

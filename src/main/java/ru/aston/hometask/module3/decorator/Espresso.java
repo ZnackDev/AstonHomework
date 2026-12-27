@@ -1,8 +1,8 @@
 package ru.aston.hometask.module3.decorator;
 
-public class Espresso extends CoffeDecorator {
-    public Espresso(Coffe decoratedCoffe) {
-        super(decoratedCoffe);
+public class Espresso extends CoffeeDecorator {
+    public Espresso(Coffee decoratedCoffee) {
+        super(decoratedCoffee);
     }
 
     @Override

@@ -1,9 +1,9 @@
 package ru.aston.hometask.module3.decorator;
 
-public class Latte extends CoffeDecorator {
+public class Latte extends CoffeeDecorator {
 
-    public Latte(Coffe decoratedCoffe) {
-        super(decoratedCoffe);
+    public Latte(Coffee decoratedCoffee) {
+        super(decoratedCoffee);
     }
 
     @Override

@@ -1,4 +1,4 @@
-package ru.aston.hometaskTest.module3;
+package ru.aston.hometasktest.module3;
 
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module3.proxy.Library;
@@ -11,12 +11,12 @@ public class ProxyTest {
     private final Library libAdmin = new ProxyLibrary("admin");
 
     @Test
-    void libUserAccessTest() {
+    void lib_userAccess_test() {
         assertEquals("Access denied!", libUser.accessBook("BookA"));
     }
 
     @Test
-    void libAdminAccessTest() {
+    void lib_adminAccess_test() {
         assertEquals("Accessing the book: BookB", libAdmin.accessBook("BookB"));
     }
 }
