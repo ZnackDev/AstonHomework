@@ -4,48 +4,32 @@ import java.util.Objects;
 
 public class Book {
 
-    private String bookName;
-    private int bookPages;
-    private int bookYearOfManufacture;
+    private final String title;
+    private final int pages;
+    private final int publicationYear;
 
-    public Book() {
-
+    public Book(String title, int pages, int publicationYear) {
+        this.title = title;
+        this.pages = pages;
+        this.publicationYear = publicationYear;
     }
 
-    public Book(String bookName, int bookPages, int bookYearOfManufacture) {
-        this.bookName = bookName;
-        this.bookPages = bookPages;
-        this.bookYearOfManufacture = bookYearOfManufacture;
+    public String getTitle() {
+        return title;
     }
 
-    public String getBookName() {
-        return bookName;
+    public int getPages() {
+        return pages;
     }
 
-    public void setBookName(String bookName) {
-        this.bookName = bookName;
-    }
-
-    public int getBookPages() {
-        return bookPages;
-    }
-
-    public void setBookPages(int bookPages) {
-        this.bookPages = bookPages;
-    }
-
-    public int getBookYearOfManufacture() {
-        return bookYearOfManufacture;
-    }
-
-    public void setBookYearOfManufacture(int bookYearOfManufacture) {
-        this.bookYearOfManufacture = bookYearOfManufacture;
+    public int getPublicationYear() {
+        return publicationYear;
     }
 
     @Override
     public String toString() {
         return "Book{" +
-                "bookName='" + bookName + '\'' +
+                "title='" + title + '\'' +
                 '}';
     }
 
@@ -53,13 +37,13 @@ public class Book {
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
         Book book = (Book) o;
-        return bookPages == book.bookPages
-                && bookYearOfManufacture == book.bookYearOfManufacture
-                && Objects.equals(bookName, book.bookName);
+        return pages == book.pages
+                && publicationYear == book.publicationYear
+                && Objects.equals(title, book.title);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(bookName, bookPages, bookYearOfManufacture);
+        return Objects.hash(title, pages, publicationYear);
     }
 }
