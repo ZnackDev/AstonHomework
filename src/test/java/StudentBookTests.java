@@ -1,5 +1,6 @@
 import org.junit.jupiter.api.Test;
 import ru.aston.hometask.module2.Book;
+import ru.aston.hometask.module2.BookService;
 import ru.aston.hometask.module2.Student;
 import ru.aston.hometask.module2.StudentBooksFileReader;
 
@@ -9,6 +10,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 public class StudentBookTests {
     private final StudentBooksFileReader reader = new StudentBooksFileReader();
+    private final BookService bookService = new BookService();
 
     @Test
     void shouldReadStudentsAndBooksFromResourceFile() {
@@ -45,7 +47,7 @@ public class StudentBookTests {
                 ))
         );
 
-        String result = reader.findFirstBookYearOfManufacture(students);
+        String result = bookService.findFirstBookPublicationYear(students);
 
         assertEquals("Год выпуска найденной книги: 2016", result);
     }
@@ -65,7 +67,7 @@ public class StudentBookTests {
                 new Student("Студент 2", List.of(shortestDuplicate2, secondBook, thirdBook, fourthBook, fifthBook))
         );
 
-        String result = reader.findFirstBookYearOfManufacture(students);
+        String result = bookService.findFirstBookPublicationYear(students);
 
         assertEquals("Год выпуска найденной книги: 2005", result);
     }
@@ -83,7 +85,7 @@ public class StudentBookTests {
                 ))
         );
 
-        String result = reader.findFirstBookYearOfManufacture(students);
+        String result = bookService.findFirstBookPublicationYear(students);
 
         assertEquals("Книга, выпущенная после 2000 года, отсутствует", result);
     }

@@ -6,12 +6,8 @@ import java.util.Objects;
 
 public class Student {
 
-    private String studentName;
-    private List<Book> books;
-
-    public Student() {
-
-    }
+    private final String studentName;
+    private final List<Book> books;
 
     public Student(String studentName, List<Book> books) {
         this.studentName = Objects.requireNonNull(studentName, "Name must not be null");
@@ -25,23 +21,15 @@ public class Student {
         return studentName;
     }
 
-    public void setStudentName(String studentName) {
-        this.studentName = studentName;
-    }
-
     public List<Book> getBooks() {
         return books;
-    }
-
-    public void setBooks(List<Book> books) {
-        this.books = books;
     }
 
     @Override
     public String toString() {
         List<String> bookNames = new ArrayList<>();
         for (Book book : books) {
-            bookNames.add(book.getBookName());
+            bookNames.add(book.getTitle());
         }
         return "Student{" +
                 "studentName='" + studentName + '\'' +

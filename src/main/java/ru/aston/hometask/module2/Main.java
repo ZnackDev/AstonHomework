@@ -7,10 +7,11 @@ public class Main {
     static void main(String[] args) {
 
         StudentBooksFileReader fileReader = new StudentBooksFileReader();
+        BookService bookService = new BookService();
 
         List<Student> studentList = fileReader.getStudentBooksFromFile("students.txt");
 
-        System.out.println(fileReader.findFirstBookYearOfManufacture(studentList));
+        System.out.println(bookService.findFirstBookPublicationYear(studentList));
 
     }
 
